@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .calendar {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .day {
+            background-color: #f9f9f9;
+            text-align: center;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .header {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Habit Tracker</h1>
+    <div class="calendar">
+        <div class="day">Sun</div>
+        <div class="day">Mon</div>
+        <div class="day">Tue</div>
+        <div class="day">Wed</div>
+        <div class="day">Thu</div>
+        <div class="day">Fri</div>
+        <div class="day">Sat</div>
+        <!-- Add calendar days dynamically here -->
+    </div>
+    <!-- Add other tracker sections below -->
+</body>
+</html>
